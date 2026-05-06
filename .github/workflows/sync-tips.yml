@@ -33,7 +33,6 @@ jobs:
 
       - name: Run sync script
         id: sync
-        continue-on-error: true
         run: |
           chmod +x scripts/sync-tips.sh
           chmod +x scripts/extract-tips.py
